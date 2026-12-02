@@ -166,7 +166,6 @@ btn_set_batas = tk.Button(
 )
 btn_set_batas.pack(side="left")
 
-# Baris 2: Form Tambah Jajan
 frame_input = tk.Frame(root, bg=warna_panel, padx=14, pady=8)
 frame_input.pack(fill="x", padx=12, pady=6)
 
